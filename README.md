@@ -2,6 +2,8 @@
 
 LLM Duet is a dynamic, multi-agent conversational arena where you can pit different Large Language Models (LLMs) against each other. Watch them debate, collaborate, or simply chat in real-time within a beautifully designed, glassmorphism UI.
 
+<img width="2556" height="1374" alt="iScreen Shoter - Dia - 260624135743" src="https://github.com/user-attachments/assets/03b8d186-c6e8-4221-9c0e-f5789fc9ef85" />
+
 ## Features ✨
 
 - **Multi-Provider Support**: Seamlessly connect to local models via **Ollama**, Apple Silicon native models via **Apfel**, and cloud models from **OpenAI** and **Gemini**.
