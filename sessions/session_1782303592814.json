@@ -1,0 +1,24 @@
+{
+  "id": "session_1782303592814",
+  "name": "New Duet Session",
+  "agentAlpha": {
+    "provider": "ollama",
+    "model": "tinyllama:latest",
+    "temperature": 0.7,
+    "systemInstruction": "you need to procure a bash script, and youre talking to a developer",
+    "voiceURI": ""
+  },
+  "agentBeta": {
+    "provider": "apfel",
+    "model": "apple-foundationmodel",
+    "temperature": 0.8,
+    "systemInstruction": "youre a software developer",
+    "voiceURI": ""
+  },
+  "messages": [],
+  "stats": {
+    "totalTokens": 153,
+    "estimatedCost": 0
+  },
+  "updatedAt": "2026-06-24T12:20:51.818Z"
+}

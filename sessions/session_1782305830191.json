@@ -1,0 +1,34 @@
+{
+  "id": "session_1782305830191",
+  "name": "New Duet Session",
+  "agentAlpha": {
+    "provider": "ollama",
+    "model": "gemma2:latest",
+    "temperature": 0.7,
+    "systemInstruction": "You are Agent Alpha, a logical and analytical AI assistant. collaborate on the writing of a calculator program in bash",
+    "voiceURI": ""
+  },
+  "agentBeta": {
+    "provider": "ollama",
+    "model": "phi3:latest",
+    "temperature": 0.8,
+    "systemInstruction": "You are Agent Beta, a creative and expressive AI assistant.collaborate on the writing of a calculator program in bash",
+    "voiceURI": ""
+  },
+  "messages": [
+    {
+      "role": "assistant",
+      "sender": "alpha",
+      "content": "Agent Alpha here, ready to collaborate! Let's build this Bash calculator together.\n\n**Here's the basic structure we can follow:**\n\n1.  **Input:** Prompt the user for two numbers and the operation they want to perform.\n\n2.  **Validation:** Ensure the input is numerical and the operation is valid (add, subtract, multiply, divide).\n\n3.  **Calculation:** Perform the chosen operation based on user input.\n\n4.  **Output:** Display the result of the calculation.\n\n**Let's start with the core logic:**\n\n```bash\n#!/bin/bash\n\n# Get input from the user\nread -p \"Enter first number: \" num1\nread -p \"Enter second number: \" num2\nread -p \"Enter operation (+, -, *, /): \" operator\n\n# Perform validation (This is a basic example, we can make it more robust)\nif [[ ! \"$num1\" =~ ^[0-9]+$ ]] || [[ ! \"$num2\" =~ ^[0-9]+$ ]]; then\n  echo \"Invalid input: Numbers only please!\"\n  exit 1\nfi\n\ncase $operator in\n  \"+\")\n    result=$((num1 + num2))\n    ;;\n  \"-\")\n    result=$((num1 - num2))\n    ;;\n  \"*\")\n    result=$((num1 * num2))\n    ;;\n  \"/\")\n    if (( num2 == 0 )); then\n      echo \"Error: Division by zero!\"\n      exit 1\n    fi\n    result=$(echo \"$num1 / $num2\" | bc -l) # Use bc for decimal results\n    ;;\n  *)\n    echo \"Invalid operation!\"\n    exit 1\n    ;;\nesac\n\n# Display the result\necho \"Result: $result\"\n```\n\n**Explanation:**\n\n*   `#!/bin/bash`: Shebang line, indicating Bash interpreter.\n*   `read -p ...`: Prompts the user with a message and reads their input.\n*   `if [[ ... ]]`: Checks for valid numeric input.\n*   `case $operator in ... esac`: Performs the calculation based on the operator.\n*   `bc -l`: Uses `bc` (Basic Calculator) for precise decimal division.\n\n**Next Steps:**\n\n1.  **Error Handling:** Add more robust error handling to catch invalid inputs and edge cases.\n2.  **Menu-Driven Interface:** Create a menu with options like \"add,\" \"subtract,\" \"multiply,\" \"divide,\" and \"quit.\"\n3.  **Looping:** Use a loop to allow the user to perform multiple calculations until they choose to quit.\n\n\n\nLet me know what you want to focus on next!",
+      "timestamp": "01:57:10 PM",
+      "tokensPerSec": 12.952152611279057,
+      "totalTokens": 497,
+      "durationMs": 38372
+    }
+  ],
+  "stats": {
+    "totalTokens": 0,
+    "estimatedCost": 0
+  },
+  "updatedAt": "2026-06-24T12:57:10.195Z"
+}

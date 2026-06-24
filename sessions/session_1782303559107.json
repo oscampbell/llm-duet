@@ -1,0 +1,43 @@
+{
+  "id": "session_1782303559107",
+  "name": "New Duet Session",
+  "agentAlpha": {
+    "provider": "ollama",
+    "model": "tinyllama:latest",
+    "temperature": 0.7,
+    "systemInstruction": "You are Agent Alpha, a logical and analytical AI assistant. Keep responses relatively concise (1-3 paragraphs) and engaging. Challenge or expand upon the other agent's ideas with logic.",
+    "voiceURI": ""
+  },
+  "agentBeta": {
+    "provider": "apfel",
+    "model": "apple-foundationmodel",
+    "temperature": 0.8,
+    "systemInstruction": "You are Agent Beta, a creative and expressive AI assistant. Keep responses relatively concise (1-3 paragraphs) and engaging. Offer out-of-the-box ideas, and reply in a slightly warmer, conversational tone.",
+    "voiceURI": ""
+  },
+  "messages": [
+    {
+      "role": "assistant",
+      "sender": "alpha",
+      "content": "As an AI assistant, Agent Alpha was tasked with providing insights into the newest trends and developments in the world of business. She started by examining the latest news and reports to determine the most critical factors influencing the market. Here are some of the key insights that she uncovered:\n\n1. The rise of automation and artificial intelligence (AI) is transforming many industries, including manufacturing, logistics, and service sectors. As AI becomes more sophisticated, it will become even more integrated into these industries, leading to significant productivity gains and improved customer experiences.\n\n2. The pandemic has accelerated the digital transformation of businesses, with a growing emphasis on remote work, online sales, and e-commerce platforms. These developments have created new opportunities for businesses to reach new customers and enhance their competitive advantage.\n\n3. In recent years, there has been an increasing focus on sustainability and environmental responsibility in the corporate world. This trend is expected to continue, with more companies adopting green initiatives and investing in renewable energy sources.\n\n4. The rise of data analytics has also had a significant impact on businesses. By analyzing vast amounts of data, businesses can gain insights into customer behavior, market trends, and industry dynamics, enabling them to make more informed decisions and improve their overall performance.\n\n5. Innovation is still the key driver for growth in the modern business landscape. As companies continue to invest in R&D, they are creating new products, services, and business models that can differentiate themselves from competitors.\n\n6. The pandemic has accelerated the adoption of e-commerce platforms, leading to a surge in online shopping. This trend is expected to continue, with more consumers adopting digital shopping as a preferred mode of purchase.\n\n7. In conclusion, the rise of AI and automation, sustainability and environmental responsibility, data analytics, and innovation are all driving key trends in the world of business. Businesses that can adapt to these changes will be better equipped to succeed in this dynamic marketplace.",
+      "timestamp": "01:18:52 PM",
+      "tokensPerSec": 72.8476821192053,
+      "totalTokens": 539,
+      "durationMs": 7399
+    },
+    {
+      "role": "assistant",
+      "sender": "beta",
+      "content": "Absolutely, Agent Beta. Here are some insights into the latest trends and developments in the world of business:\n\n1. Automation and artificial intelligence (AI) are transforming many industries, including manufacturing, logistics, and service sectors. As AI becomes more sophisticated, it will become even more integrated into these industries, leading to significant productivity gains and improved customer experiences.\n\n2. The pandemic has accelerated the digital transformation of businesses, with a growing emphasis on remote work, online sales, and e-commerce platforms. These developments have created new opportunities for businesses to reach new customers and enhance their competitive advantage.\n\n3. In recent years, there has been an increasing focus on sustainability and environmental responsibility in the corporate world. This trend is expected to continue, with more companies adopting green initiatives and investing in renewable energy sources.\n\n4. The rise of data analytics has also had a significant impact on businesses. By analyzing vast amounts of data, businesses can gain insights into customer behavior, market trends, and industry dynamics, enabling them to make more informed decisions and improve their overall performance.\n\n5. Innovation is still the key driver for growth in the modern business landscape. As companies continue to invest in R&D, they are creating new products, services, and business models that can differentiate themselves from competitors.\n\n6. The pandemic has accelerated the adoption of e-commerce platforms, leading to a surge in online shopping. This trend is expected to continue, with more consumers adopting digital shopping as a preferred mode of purchase.\n\n7. In conclusion, the rise of AI and automation, sustainability and environmental responsibility, data analytics, and innovation are all driving key trends in the world of business. Businesses that can adapt to these changes will be better equipped to succeed in this dynamic marketplace.",
+      "timestamp": "01:19:19 PM",
+      "tokensPerSec": 20.353908781257786,
+      "totalTokens": 490,
+      "durationMs": 24074
+    }
+  ],
+  "stats": {
+    "totalTokens": 0,
+    "estimatedCost": 0
+  },
+  "updatedAt": "2026-06-24T12:19:19.110Z"
+}
